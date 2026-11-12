@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>DAQ Arquitectura — Propuesta C, En Sitio</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+body{margin:0}
+a{color:inherit}a:hover{opacity:.75}
+</style>
+</helmet>
+<div style="background: #ECEAE5; color: #1B1C1E; font-family: 'Barlow', system-ui, sans-serif; font-size: 17px; line-height: 1.55">
+
+<div style="background: #1B1C1E; color: #F4F2ED">
+<header style="max-width: 1280px; margin: 0 auto; padding: 20px clamp(20px, 5vw, 48px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px">
+<img src="/_blob/e43b1c5ae56c815ef4bba211f0e3353d" alt="DAQ Arquitectura" style="height: 42px; width: auto">
+<nav aria-label="Principal" style="display: flex; flex-wrap: wrap; gap: 4px 30px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 18px; letter-spacing: 0.06em; text-transform: uppercase">
+<a href="#servicios" style="text-decoration: none; padding: 10px 0">Servicios</a>
+<a href="#metodo" style="text-decoration: none; padding: 10px 0">Método</a>
+<a href="#proyectos" style="text-decoration: none; padding: 10px 0">Proyectos</a>
+<a href="#clientes" style="text-decoration: none; padding: 10px 0">Clientes</a>
+</nav>
+<a href="tel:+526624047111" style="text-decoration: none; background: {{accent}}; color: #1B1C1E; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: 0.04em; padding: 12px 20px">(662) 404 7111</a>
+</header>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: clamp(32px, 6vw, 72px) clamp(20px, 5vw, 48px) 0">
+<h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(56px, 11.5vw, 168px); line-height: 0.88; text-transform: uppercase; letter-spacing: -0.01em">Construimos confianza. <span style="color: {{accent}}">Entregamos resultados.</span></h1>
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 24px">
+<p style="margin: 0; max-width: 560px; font-size: 19px; color: #D5D2CB">Diseño, planeación, construcción y entrega. El aliado de obra de los despachos de arquitectura en Hermosillo, Sonora.</p>
+<a href="#contacto" style="text-decoration: none; background: {{accent}}; color: #1B1C1E; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 0.04em; text-transform: uppercase; padding: 16px 32px">Solicita tu presupuesto</a>
+</div>
+<div style="margin-top: clamp(32px, 5vw, 56px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 8px">
+<img src="/_blob/7db8cd8f318462508565cf9d4e318ab4" alt="Estructura metálica en montaje" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+<img src="/_blob/a35c097ba1c931d31e61d5de09ab3b36" alt="Colado de concreto con bomba en obra" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+<img src="/_blob/7bf51d41ee85f192c21cfc5ccb79b692" alt="Residencia terminada con fachada de piedra" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+</div>
+</section>
+</div>
+
+<ul style="list-style: none; margin: 0; padding: 0; background: {{accent}}; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(22px, 2.4vw, 30px); text-transform: uppercase; text-align: center">
+<li style="padding: 20px 12px">Comercial</li>
+<li style="padding: 20px 12px">Industrial</li>
+<li style="padding: 20px 12px">Residencial</li>
+<li style="padding: 20px 12px">Urbanismo</li>
+</ul>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: clamp(56px, 8vw, 104px) clamp(20px, 5vw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 40px; align-items: center">
+<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(40px, 5.6vw, 76px); line-height: 0.95; text-transform: uppercase">Tú diseñas. Nosotros lo construimos.</h2>
+<div style="display: flex; flex-direction: column; gap: 18px; color: #3F4144">
+<p style="margin: 0">Nos encargamos de la ejecución de obra, acabados especializados, instalaciones y mano de obra calificada: anteproyectos, proyectos ejecutivos, arquitectónicos, industriales y llave en mano.</p>
+<p style="margin: 0">Personal técnico y profesional para cumplir cualquier desafío de tiempo y costo.</p>
+</div>
+</section>
+
+<section id="servicios" style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px) clamp(56px, 8vw, 104px)">
+<h2 style="margin: 0 0 32px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 52px); line-height: 1; text-transform: uppercase; border-bottom: 4px solid #1B1C1E; padding-bottom: 16px">Servicios</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px">
+<sc-for list="{{grupos}}" as="g" hint-placeholder-count="3">
+<article style="background: #FFFFFF; display: flex; flex-direction: column">
+<img src="{{g.img}}" alt="{{g.alt}}" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover">
+<div style="padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 34px; line-height: 1; text-transform: uppercase">{{g.t}}</h3>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column">
+<sc-for list="{{g.items}}" as="it" hint-placeholder-count="5">
+<li style="padding: 11px 0; border-top: 1px solid #D9D6CF; font-size: 16px; font-weight: 500">{{it}}</li>
+</sc-for>
+</ul>
+</div>
+</article>
+</sc-for>
+</div>
+</section>
+
+<section id="metodo" style="background: #1B1C1E; color: #F4F2ED">
+<div style="max-width: 1280px; margin: 0 auto; padding: clamp(56px, 8vw, 104px) clamp(20px, 5vw, 48px)">
+<h2 style="margin: 0 0 40px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(40px, 5.6vw, 76px); line-height: 0.95; text-transform: uppercase">Nuestro método: <span style="color: {{accent}}">5 etapas.</span></h2>
+<ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column">
+<sc-for list="{{pasos}}" as="p" hint-placeholder-count="5">
+<li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 22px 0; border-top: 1px solid #4A4C50">
+<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 56px; line-height: 0.9; color: {{accent}}; width: 72px">{{p.n}}</span>
+<h3 style="margin: 0; flex: 1 1 280px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: clamp(28px, 3.4vw, 44px); line-height: 1; text-transform: uppercase">{{p.t}}</h3>
+<p style="margin: 0; flex: 1 1 280px; color: #D5D2CB">{{p.d}}</p>
+</li>
+</sc-for>
+</ol>
+</div>
+</section>
+
+<section id="proyectos" style="max-width: 1280px; margin: 0 auto; padding: clamp(56px, 8vw, 104px) clamp(20px, 5vw, 48px)">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 32px; border-bottom: 4px solid #1B1C1E; padding-bottom: 16px">
+<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 52px); line-height: 1; text-transform: uppercase">Proyectos</h2>
+<a href="#proyectos" style="font-weight: 600; padding: 10px 0">Ver todo el portafolio →</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 8px">
+<sc-for list="{{proyectos}}" as="p" hint-placeholder-count="8">
+<figure style="margin: 0; position: relative; background: #1B1C1E">
+<img src="{{p.img}}" alt="{{p.t}}" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+<figcaption style="padding: 14px 16px; color: #F4F2ED; display: flex; flex-direction: column; gap: 2px">
+<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: {{accent}}">{{p.c}}</span>
+<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 24px; line-height: 1.1; text-transform: uppercase">{{p.t}}</span>
+</figcaption>
+</figure>
+</sc-for>
+</div>
+</section>
+
+<section id="clientes" style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px) clamp(56px, 8vw, 104px)">
+<h2 style="margin: 0 0 24px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 52px); line-height: 1; text-transform: uppercase; border-bottom: 4px solid #1B1C1E; padding-bottom: 16px">Nuestros clientes</h2>
+<ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px">
+<sc-for list="{{clientes}}" as="c" hint-placeholder-count="15">
+<li style="background: #FFFFFF; padding: 24px 16px; text-align: center; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 22px; text-transform: uppercase">{{c}}</li>
+</sc-for>
+</ul>
+</section>
+
+<section id="contacto" style="background: {{accent}}">
+<div style="max-width: 1280px; margin: 0 auto; padding: clamp(56px, 8vw, 104px) clamp(20px, 5vw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(48px, 7.4vw, 104px); line-height: 0.9; text-transform: uppercase">¿Listo para construir?</h2>
+<address style="font-style: normal; display: flex; flex-direction: column; font-size: 20px; font-weight: 600">
+<a href="tel:+526624047111" style="padding: 8px 0; text-decoration: none">(662) 404 7111 · (662) 211 0478</a>
+<a href="tel:+526622990628" style="padding: 8px 0; text-decoration: none">(662) 299 0628</a>
+<a href="mailto:presupuestos@daguilar.mx" style="padding: 8px 0">presupuestos@daguilar.mx</a>
+</address>
+</div>
+<form style="background: #1B1C1E; color: #F4F2ED; padding: clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 16px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Nombre
+<input type="text" name="nombre" style="background: #F4F2ED; border: 0; color: #1B1C1E; font: inherit; font-weight: 400; font-size: 16px; padding: 14px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Teléfono o correo
+<input type="text" name="contacto" style="background: #F4F2ED; border: 0; color: #1B1C1E; font: inherit; font-weight: 400; font-size: 16px; padding: 14px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">¿Qué necesitas construir?
+<textarea name="mensaje" rows="3" style="background: #F4F2ED; border: 0; color: #1B1C1E; font: inherit; font-weight: 400; font-size: 16px; padding: 14px; resize: vertical"></textarea></label>
+<button type="submit" style="background: {{accent}}; color: #1B1C1E; border: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 0.04em; text-transform: uppercase; padding: 16px; cursor: pointer">Enviar</button>
+</form>
+</div>
+</section>
+
+<footer style="background: #1B1C1E; color: #D5D2CB">
+<div style="max-width: 1280px; margin: 0 auto; padding: 28px clamp(20px, 5vw, 48px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 14px">
+<img src="/_blob/e43b1c5ae56c815ef4bba211f0e3353d" alt="DAQ Arquitectura" style="height: 32px; width: auto">
+<span>Facebook: DAQ Arquitectura · Instagram: daq.mx</span>
+<span>Hermosillo, Sonora · © 2026</span>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#FFC21A","options":["#FFC21A","#FF8A1F","#C8E03C","#F4F2ED"]},"$preview":{"width":1440,"height":4250}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+accent: this.props.accent ?? '#FFC21A',
+grupos: [
+{ t: 'Diseño y proyecto', img: '/_blob/05750601ecd8dc2b88ee8798f78795fb', alt: 'Interior comercial con arcos de colores', items: ['Arquitectura residencial y corporativa','Diseño de interiores','Urbanismo','Anteproyectos y proyectos ejecutivos','Ingeniería de costos'] },
+{ t: 'Obra y estructura', img: '/_blob/420f57d9c917272f7327ec27d7287e3f', alt: 'Cimentación y obra civil en proceso', items: ['Obra civil e industrial','Terracerías y pavimentos','Naves industriales','Edificación vertical y mezzanine','DRO'] },
+{ t: 'Instalaciones', img: '/_blob/90e165bb73a87c986dfc209dd1369826', alt: 'Interior de nave con instalaciones', items: ['Eléctrica en media y baja tensión','Hidrosanitaria, pluvial y gas','Aire acondicionado','Sistema contra incendio','Voz y datos, CCTV, control de acceso'] }
+],
+pasos: [
+['Levantamiento','Análisis del sitio y sus problemáticas.'],
+['Alcance','Conceptualización del proyecto.'],
+['Ingenierías y permisos','Proyecto arquitectónico.'],
+['Construcción','Ejecución del proyecto.'],
+['Entrega','Proyecto terminado.']
+].map((p, i) => ({ n: String(i + 1), t: p[0], d: p[1] })),
+proyectos: [
+['Nave con cubierta solar','Estructural','/_blob/5c2bec211c6ae39f591c388fec63a7fe'],
+['Tanque y obra hidráulica','Obra civil','/_blob/f461d2c3a06cf7ee04215adb58362320'],
+['Vivienda residencial','Arquitectónico','/_blob/83d9879c976ec202b933450bfe182b83'],
+['Cancha deportiva techada','Otros','/_blob/a2957d737cfc90e189440d6938f1ce1d']
+].map((p) => ({ t: p[0], c: p[1], img: p[2] })),
+clientes: ['Grupo México','Nissan','Pacific Mining Services','Gobierno de Sonora','Ventura Residential Club','Beroa Residencial','Altarena','GarGom','Ópalo Estudio','Solensa','Grupo ARRES','Puerto Carguero','San Francisco','Arte Sacro','Sonora Iluminación']
+};
+}
+}
+</script>
+</body>
+</html>
