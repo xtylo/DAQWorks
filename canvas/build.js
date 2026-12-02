@@ -17,6 +17,7 @@ function render(t,scope){
   }
   return out.replace(/\{\{(.*?)\}\}/g,(m,p)=>esc(get(scope,p)));
 }
+const scripts={Sitio:['../assets/js/contacto.js']};
 for(const [src,dst] of [['Main','a-obra-negra'],['Plano','b-plano'],['Sitio','c-en-sitio']]){
   const h=fs.readFileSync(`canvas/${src}.dc.html`,'utf8');
   const title=h.match(/<title>(.*?)<\/title>/)[1];
@@ -27,5 +28,5 @@ for(const [src,dst] of [['Main','a-obra-negra'],['Plano','b-plano'],['Sitio','c-
   const c=new C(); c.props={};
   let html=render(body,c.renderVals()).replace(/\/_blob\/([0-9a-f]+)/g,(m,id)=>'../assets/img/'+blobs[id]);
   if(/\{\{|sc-for|_blob/.test(html)) throw new Error('leftover in '+src);
-  fs.writeFileSync(`docs/propuestas/${dst}.html`,`<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>${title}</title>\n${helmet}\n<style>html{scroll-behavior:smooth}*{box-sizing:border-box}</style>\n</head>\n<body>\n${html}\n</body>\n</html>\n`);
+  fs.writeFileSync(`docs/propuestas/${dst}.html`,`<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>${title}</title>\n${helmet}\n<style>html{scroll-behavior:smooth}*{box-sizing:border-box}</style>\n</head>\n<body>\n${html}\n${(scripts[src]||[]).map(u=>`<script src="${u}" defer></script>\n`).join('')}</body>\n</html>\n`);
 }

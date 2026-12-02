@@ -109,13 +109,17 @@ a{color:inherit}a:hover{opacity:.75}
 </div>
 </section>
 
-<section id="clientes" style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px) clamp(56px, 8vw, 104px)">
-<h2 style="margin: 0 0 24px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 52px); line-height: 1; text-transform: uppercase; border-bottom: 4px solid #1B1C1E; padding-bottom: 16px">Nuestros clientes</h2>
-<ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px">
-<sc-for list="{{clientes}}" as="c" hint-placeholder-count="15">
-<li style="background: #FFFFFF; padding: 24px 16px; text-align: center; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 22px; text-transform: uppercase">{{c}}</li>
+<section id="clientes" style="background: #1B1C1E; color: #F4F2ED">
+<div style="max-width: 1280px; margin: 0 auto; padding: clamp(56px, 8vw, 104px) clamp(20px, 5vw, 48px)">
+<h2 style="margin: 0 0 32px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 52px); line-height: 1; text-transform: uppercase; border-bottom: 4px solid {{accent}}; padding-bottom: 16px">Nuestros clientes</h2>
+<ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(clamp(150px, 13vw, 190px), 1fr)); gap: 8px">
+<sc-for list="{{clientes}}" as="c" hint-placeholder-count="18">
+<li style="background: #26272A; height: 136px; box-sizing: border-box; padding: 24px 20px; display: flex; align-items: center; justify-content: center">
+<img src="{{c.logo}}" alt="{{c.n}}" loading="lazy" style="display: block; width: 100%; height: 80px; object-fit: contain">
+</li>
 </sc-for>
 </ul>
+</div>
 </section>
 
 <section id="contacto" style="background: {{accent}}">
@@ -128,14 +132,15 @@ a{color:inherit}a:hover{opacity:.75}
 <a href="mailto:presupuestos@daguilar.mx" style="padding: 8px 0">presupuestos@daguilar.mx</a>
 </address>
 </div>
-<form style="background: #1B1C1E; color: #F4F2ED; padding: clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 16px">
+<form id="form-contacto" data-whatsapp="521234567890" style="background: #1B1C1E; color: #F4F2ED; padding: clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 16px">
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Nombre
-<input type="text" name="nombre" style="background: #F4F2ED; border: 0; color: #1B1C1E; font: inherit; font-weight: 400; font-size: 16px; padding: 14px"></label>
+<input type="text" name="nombre" required autocomplete="name" style="background: #F4F2ED; border: 0; color: #1B1C1E; font: inherit; font-weight: 400; font-size: 16px; padding: 14px"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Teléfono o correo
-<input type="text" name="contacto" style="background: #F4F2ED; border: 0; color: #1B1C1E; font: inherit; font-weight: 400; font-size: 16px; padding: 14px"></label>
+<input type="text" name="contacto" required autocomplete="tel" style="background: #F4F2ED; border: 0; color: #1B1C1E; font: inherit; font-weight: 400; font-size: 16px; padding: 14px"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">¿Qué necesitas construir?
-<textarea name="mensaje" rows="3" style="background: #F4F2ED; border: 0; color: #1B1C1E; font: inherit; font-weight: 400; font-size: 16px; padding: 14px; resize: vertical"></textarea></label>
-<button type="submit" style="background: {{accent}}; color: #1B1C1E; border: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 0.04em; text-transform: uppercase; padding: 16px; cursor: pointer">Enviar</button>
+<textarea name="mensaje" rows="3" required style="background: #F4F2ED; border: 0; color: #1B1C1E; font: inherit; font-weight: 400; font-size: 16px; padding: 14px; resize: vertical"></textarea></label>
+<button type="submit" style="background: {{accent}}; color: #1B1C1E; border: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 0.04em; text-transform: uppercase; padding: 16px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.6A8.4 8.4 0 1 1 21 11.5z"></path></svg>Enviar por WhatsApp</button>
+<p style="margin: 0; font-size: 14px; color: #D5D2CB">Se abrirá WhatsApp con tu mensaje listo para enviar.</p>
 </form>
 </div>
 </section>
@@ -172,7 +177,26 @@ proyectos: [
 ['Vivienda residencial','Arquitectónico','/_blob/83d9879c976ec202b933450bfe182b83'],
 ['Cancha deportiva techada','Otros','/_blob/a2957d737cfc90e189440d6938f1ce1d']
 ].map((p) => ({ t: p[0], c: p[1], img: p[2] })),
-clientes: ['Grupo México','Nissan','Pacific Mining Services','Gobierno de Sonora','Ventura Residential Club','Beroa Residencial','Altarena','GarGom','Ópalo Estudio','Solensa','Grupo ARRES','Puerto Carguero','San Francisco','Arte Sacro','Sonora Iluminación']
+clientes: [
+{ n: 'Gobierno de Sonora', logo: '../assets/img/clientes/sonora.png' },
+{ n: 'Ventura Residential Club', logo: '../assets/img/clientes/ventura.png' },
+{ n: 'Grupo México', logo: '../assets/img/clientes/grupo-mexico.png' },
+{ n: 'Beroa Residencial', logo: '../assets/img/clientes/beroa.png' },
+{ n: 'San Francisco Pastelería', logo: '../assets/img/clientes/san-francisco.png' },
+{ n: 'Altarena', logo: '../assets/img/clientes/altarena.png' },
+{ n: 'GarGom', logo: '../assets/img/clientes/gargom.png' },
+{ n: 'et studio', logo: '../assets/img/clientes/et-studio.png' },
+{ n: 'Ópalo Estudio Arquitectónico', logo: '../assets/img/clientes/opalo.png' },
+{ n: 'Nissan', logo: '../assets/img/clientes/nissan.png' },
+{ n: 'Cliente (logo árbol)', logo: '../assets/img/clientes/arbol.png' },
+{ n: 'Pacific Mining Services', logo: '../assets/img/clientes/pacific-mining.png' },
+{ n: 'Sonora Iluminación', logo: '../assets/img/clientes/sonora-iluminacion.png' },
+{ n: 'Arte Sacro y Bienes Culturales, Arquidiócesis de Hermosillo', logo: '../assets/img/clientes/arte-sacro.png' },
+{ n: 'Puerto Carguero Logistics', logo: '../assets/img/clientes/puerto-carguero.png' },
+{ n: 'Cliente (logo T)', logo: '../assets/img/clientes/t-logo.png' },
+{ n: 'Solensa', logo: '../assets/img/clientes/solensa.png' },
+{ n: 'Grupo ARRES', logo: '../assets/img/clientes/arres.png' }
+]
 };
 }
 }
