@@ -4,16 +4,17 @@ Sitio web responsivo para DAQ Arquitectura (Hermosillo, Sonora).
 
 ## Estructura
 
-- `docs/` — el sitio publicado (GitHub Pages: rama principal, carpeta `/docs`).
-  - `index.html` — índice con enlaces a las propuestas.
-  - `propuestas/` — las tres propuestas de página de inicio como HTML estático.
+- `docs/` — el sitio publicado en https://daqworks.mx (GitHub Pages: rama principal, carpeta `/docs`).
+  - `index.html` — página de inicio: la propuesta C (generada por `build.js`, no editar a mano).
+  - `CNAME` — dominio propio para GitHub Pages (`daqworks.mx`).
+  - `propuestas/` — las tres propuestas de diseño originales y su índice (`propuestas/index.html`, marcado `noindex`).
     - `a-obra-negra.html` — oscuro, fiel al portafolio.
     - `b-plano.html` — claro, técnico.
     - `c-en-sitio.html` — industrial, alto contraste. **Elegida por el cliente.**
-  - `assets/img/` — logo y fotos extraídas del portafolio (baja resolución; reemplazar por originales).
-  - `assets/img/clientes/` — logos de clientes recortados del portafolio.
-  - `assets/js/contacto.js` — envía el formulario de contacto de la propuesta C por WhatsApp. El número destino está en `data-whatsapp` del formulario, en `canvas/Sitio.dc.html` (formato `52` + 10 dígitos, sin `+`); tras cambiarlo, correr `node canvas/build.js`.
-- `canvas/` — fuente de diseño del lienzo de Claude (`*.dc.html`, `canvas.json`) y `build.js`, que regenera `docs/propuestas/` a partir de esa fuente: `node canvas/build.js` desde la raíz.
+  - `assets/img/` — logo, favicons y fotos extraídas del portafolio (baja resolución; reemplazar por originales).
+  - `assets/img/clientes/` — logos de clientes en blanco, recortados del portafolio.
+  - `assets/js/contacto.js` — envía el formulario de contacto por WhatsApp. El número destino está en `data-whatsapp` del formulario, en `canvas/Sitio.dc.html` (formato `52` + 10 dígitos, sin `+`).
+- `canvas/` — fuente de diseño (`*.dc.html`, `canvas.json`) y `build.js`. Después de cualquier cambio en la fuente, correr `node canvas/build.js` desde la raíz: regenera `docs/index.html` y `docs/propuestas/*.html`.
 - `PORTAFOLIO DAQ.pdf` — portafolio de servicios del cliente (fuente del contenido). No se publica en el sitio, pero sí es visible en el repositorio si este es público.
 
 ## Pendientes con el cliente

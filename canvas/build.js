@@ -28,5 +28,24 @@ for(const [src,dst] of [['Main','a-obra-negra'],['Plano','b-plano'],['Sitio','c-
   const c=new C(); c.props={};
   let html=render(body,c.renderVals()).replace(/\/_blob\/([0-9a-f]+)/g,(m,id)=>'../assets/img/'+blobs[id]);
   if(/\{\{|sc-for|_blob/.test(html)) throw new Error('leftover in '+src);
+  if(src==='Sitio'){
+    const homeHtml=html.split('../assets/').join('assets/');
+    const homeHead=[
+      '<title>DAQ Arquitectura | Diseño y construcción en Hermosillo, Sonora</title>',
+      '<meta name="description" content="Diseño, planeación, construcción y entrega. Obra civil, estructuras, instalaciones y proyectos llave en mano para los sectores comercial, industrial, residencial y urbanismo en Hermosillo, Sonora.">',
+      '<link rel="canonical" href="https://daqworks.mx/">',
+      '<meta property="og:type" content="website">',
+      '<meta property="og:locale" content="es_MX">',
+      '<meta property="og:title" content="DAQ Arquitectura | Construimos confianza, entregamos resultados">',
+      '<meta property="og:description" content="Diseño, planeación, construcción y entrega en Hermosillo, Sonora.">',
+      '<meta property="og:url" content="https://daqworks.mx/">',
+      '<meta property="og:image" content="https://daqworks.mx/assets/img/casa.jpg">',
+      '<meta name="theme-color" content="#1B1C1E">',
+      '<link rel="icon" type="image/png" href="assets/img/favicon.png">',
+      '<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">'
+    ].join('\n');
+    const homeScripts=(scripts[src]||[]).map(u=>`<script src="${u.split('../assets/').join('assets/')}" defer></script>\n`).join('');
+    fs.writeFileSync('docs/index.html',`<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n${homeHead}\n${helmet}\n<style>html{scroll-behavior:smooth}*{box-sizing:border-box}</style>\n</head>\n<body>\n${homeHtml}\n${homeScripts}</body>\n</html>\n`);
+  }
   fs.writeFileSync(`docs/propuestas/${dst}.html`,`<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>${title}</title>\n${helmet}\n<style>html{scroll-behavior:smooth}*{box-sizing:border-box}</style>\n</head>\n<body>\n${html}\n${(scripts[src]||[]).map(u=>`<script src="${u}" defer></script>\n`).join('')}</body>\n</html>\n`);
 }
